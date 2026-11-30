@@ -361,6 +361,7 @@ for rs, ks in COMBOS:
     <div class="area-others"><span>%(rn)s 다른 작업</span>%(same_r)s</div>
     <div class="area-others"><span>다른 지역 %(kn)s</span>%(same_k)s</div>
     <div class="area-others"><span>더 보기</span><a href="area-%(aslug)s.html">%(aname)s 냉장고장 안내</a><a href="%(glink)s.html">%(gname)s %(gsuf)s</a><a href="works.html">작업 기록 전체</a><a href="qa.html">질문과 답변</a></div>
+    <div class="area-others"><span>비용 한눈에</span><a href="fridge-cabinet-price.html">냉장고장 가격</a><a href="partition-cost.html">냉장고장 칸막이 제거 비용</a><a href="fridge-cabinet-reform-cost.html">냉장고장 리폼 비용</a><a href="fridge-cabinet-make-cost.html">냉장고장 제작 비용</a></div>
   </div>
 </section>
 ''' % {'kintro': H.escape(kintro), 'rintro': H.escape(AINTRO[aslug]), 'price_big': {'partition': '30만원', 'kitchenfit': '100만원~', 'custom': '100만원~', 'homebar': '100만원~', 'range': '사진 견적', 'shoe': '하루', 'robot': '사진 견적', 'pillar': '30만원', 'cost': '30만원', 'homecafe': '100만원~', 'make': '100만원~', 'demolish': '30만원~', 'install': '하루', 'pricing': '30만원', 'side': '사진 견적', 'fridgebar': '100만원~', 'storage': '사진 견적', 'door': '사진 견적', 'ttungnaeng': '30만원~', 'interior': '30만원~', 'faucet': '사진 견적', 'sinkbowl': '사진 견적', 'hood': '사진 견적', 'dishwasher': '사진 견적', 'uppersag': '사진 견적', 'furniture': '100만원~'}.get(ks, '30만원~'),
