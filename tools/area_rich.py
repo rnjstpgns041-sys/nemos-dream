@@ -71,8 +71,8 @@ def area_rich(body, name, show, towns):
       <thead><tr><th>작업</th><th>이런 경우</th><th>비용</th></tr></thead>
       <tbody>
         <tr><td>칸막이·기둥 제거 리폼</td><td>옵션 냉장고장을 살리고 가운데만 빼서 키친핏 자리 만들기</td><td><b>30만원</b></td></tr>
-        <tr><td>키친핏 냉장고장 맞춤제작</td><td>냉장고 모델에 맞춰 냉장고장을 새로 짜기</td><td><b>100만원부터</b></td></tr>
-        <tr><td>홈바장·수납장 맞춤제작</td><td>냉장고 옆이나 빈 벽에 홈바장, 렌지장, 밥솥장 넣기</td><td><b>100만원부터</b></td></tr>
+        <tr><td>키친핏 냉장고장 맞춤제작</td><td>냉장고 모델에 맞춰 냉장고장을 새로 짜기</td><td><b>110만원부터</b></td></tr>
+        <tr><td>홈바장·수납장 맞춤제작</td><td>냉장고 옆이나 빈 벽에 홈바장, 렌지장, 밥솥장 넣기</td><td><b>110만원부터</b></td></tr>
       </tbody>
     </table>
     <p class="price-note">VAT 별도예요. 장 크기와 추가 구성에 따라 달라져서, 사진을 보고 우리 집 금액을 정확히 알려드려요. <a href="price.html">비용 자세히 보기</a></p>
