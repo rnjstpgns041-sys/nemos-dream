@@ -70,16 +70,16 @@ def area_rich(body, name, show, towns):
     <table class="area-price">
       <thead><tr><th>작업</th><th>이런 경우</th><th>비용</th></tr></thead>
       <tbody>
-        <tr><td>칸막이·기둥 제거 리폼</td><td>옵션 냉장고장을 살리고 가운데만 빼서 키친핏 자리 만들기</td><td><b>30만원</b></td></tr>
-        <tr><td>키친핏 냉장고장 맞춤제작</td><td>냉장고 모델에 맞춰 냉장고장을 새로 짜기</td><td><b>100만원부터</b></td></tr>
-        <tr><td>홈바장·수납장 맞춤제작</td><td>냉장고 옆이나 빈 벽에 홈바장, 렌지장, 밥솥장 넣기</td><td><b>100만원부터</b></td></tr>
+        <tr><td>칸막이·기둥 제거 리폼</td><td>옵션 냉장고장을 살리고 가운데만 빼서 키친핏 자리 만들기</td><td><b>40만원</b></td></tr>
+        <tr><td>키친핏 냉장고장 맞춤제작</td><td>냉장고 모델에 맞춰 냉장고장을 새로 짜기</td><td><b>110만원부터</b></td></tr>
+        <tr><td>홈바장·수납장 맞춤제작</td><td>냉장고 옆이나 빈 벽에 홈바장, 렌지장, 밥솥장 넣기</td><td><b>110만원부터</b></td></tr>
       </tbody>
     </table>
     <p class="price-note">VAT 별도예요. 장 크기와 추가 구성에 따라 달라져서, 사진을 보고 우리 집 금액을 정확히 알려드려요. <a href="price.html">비용 자세히 보기</a></p>
   </div>
 </section>
 ''' % {'name': name}
-    extra_faq = ('<details><summary>%s 칸막이 제거는 얼마인가요?</summary><p class="a">옵션 냉장고장을 살리고 가운데 칸막이나 기둥만 빼는 리폼은 30만원이에요(VAT 별도). 보강과 몰딩·마루 마감까지 포함해요.</p></details>'
+    extra_faq = ('<details><summary>%s 칸막이 제거는 얼마인가요?</summary><p class="a">옵션 냉장고장을 살리고 가운데 칸막이나 기둥만 빼는 리폼은 40만원이에요(VAT 별도). 보강과 몰딩·마루 마감까지 포함해요.</p></details>'
                  '<details><summary>자재는 어떤 걸 쓰나요?</summary><p class="a">포름알데히드 방출량 0.5mg/L 이하인 E0 등급 친환경 자재로 짜요.</p></details>'
                  '<details><summary>견적은 어떻게 받나요?</summary><p class="a">현장 사진 2~3장, 냉장고 모델명, 아파트 이름을 문자로 보내 주세요. 작업 중엔 전화를 못 받을 때가 많아 문자가 가장 빨라요.</p></details>') % name
     if c.get('quote'):  # 대표 현장 후기는 아래 후기 목록에서 빼서 같은 말이 두 번 안 나오게

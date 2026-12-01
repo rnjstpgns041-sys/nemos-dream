@@ -53,25 +53,25 @@ function dec(h){
 
 // ---------- 가견적 ----------
 function estimate(){
-  if(S.job==='part')return {txt:'30만원',note:'칸막이·기둥 제거, 상부장과 천장 보강, 바닥·벽 마감, 폐자재 처리 포함'};
+  if(S.job==='part')return {txt:'40만원',note:'칸막이·기둥 제거, 상부장과 천장 보강, 바닥·벽 마감, 폐자재 처리 포함'};
   if(S.job==='gap'){
     var plain=S.tall==='none'||((S.tall==='two'||S.tall==='one')&&S.low==='norm'&&!S.robot);
-    return plain?{txt:'70만원',note:'칸막이 제거 + 남는 폭에 틈새장까지'}:{txt:'70만원~',note:'칸막이 제거 + 틈새장. 고른 키큰장 구성에 따라 금액이 달라져서 사진 보고 알려드려요'};
+    return plain?{txt:'80만원',note:'칸막이 제거 + 남는 폭에 틈새장까지'}:{txt:'80만원~',note:'칸막이 제거 + 틈새장. 고른 키큰장 구성에 따라 금액이 달라져서 사진 보고 알려드려요'};
   }
   var T=S.tall,has=T!=='none';
   var r=has&&S.robot,
       c=T==='rice'||T==='ricerange'||(has&&S.low==='rice'),
       g=T==='ricerange'||T==='ovenrange'||(has&&S.low==='oven'),
       b=T==='bar',cnt=[r,g,c,b].filter(Boolean).length,t=null;
-  if(cnt===0)t=100;
-  else if(cnt===1&&r)t=100;
-  else if(cnt===1&&(g||c))t=110;
-  else if(cnt===2&&g&&c)t=115;
-  else if(cnt===1&&b)t=130;
-  else if(cnt===2&&b&&(g||c))t=140;
+  if(cnt===0)t=110;
+  else if(cnt===1&&r)t=110;
+  else if(cnt===1&&(g||c))t=120;
+  else if(cnt===2&&g&&c)t=125;
+  else if(cnt===1&&b)t=140;
+  else if(cnt===2&&b&&(g||c))t=150;
   var drawer=has&&S.low==='drawer';
   if(t!==null)return {txt:t+'만원'+(drawer?'~':''),note:drawer?'서랍장은 서랍 수에 따라 조금 달라져요':'기본 단가 기준 (냉장고장 맞춤제작)'};
-  var min=b?140:(g&&c)?115:(g||c)?110:100;
+  var min=b?150:(g&&c)?125:(g||c)?120:110;
   return {txt:min+'만원~',note:'구성이 많아서 사진을 보고 정확한 금액을 알려드려요'};
 }
 
