@@ -9,6 +9,7 @@ var TYPES={
   k1:{n:'키친핏 1도어 (냉장·냉동·김치)',w:595,h:1855,d:690,doors:'1'},
   k3:{n:'키친핏 3도어 (위 문 + 아래 서랍 2칸)',w:595,h:1855,d:690,doors:'3'},
   k4:{n:'키친핏 4도어',w:912,h:1855,d:690,doors:'4'},
+  kim4:{n:'4도어 김치냉장고 (위 양문 + 아래 서랍 2칸)',w:912,h:1855,d:690,doors:'k4'},
   big:{n:'양문형·일반 4도어 (뚱냉)',w:912,h:1800,d:920,doors:'4'},
   custom:{n:'직접 입력',w:600,h:1850,d:700,doors:'1'}
 };
@@ -152,6 +153,11 @@ function render(){
       if(TYPES[f.t]&&TYPES[f.t].doors==='4'){
         s+=door(c.x+G,LOW+G/2,z,hw,top,'l','dz-frd')+door(c.x+c.w/2+G/2,LOW+G/2,z,hw,top,'r','dz-frd');
         s+=box(c.x+G,G,z+dr,hw,lo,S.open?260:0,'dz-frd')+box(c.x+c.w/2+G/2,G,z+dr,hw,lo,S.open?260:0,'dz-frd');
+      }else if(TYPES[f.t]&&TYPES[f.t].doors==='k4'){
+        // 4도어 김치냉장고: 위 절반 좌우 양문 + 아래 가로 서랍 2칸 (2026-12-07 사장님 사진 참고)
+        var fh=L.bodyH-G*2,uh=fh*0.5,dh2=(fh-uh-G*2)/2;
+        s+=door(c.x+G,G*3+dh2*2,z,hw,uh,'l','dz-frd')+door(c.x+c.w/2+G/2,G*3+dh2*2,z,hw,uh,'r','dz-frd');
+        s+=box(c.x+G,G,z+dr,c.w-G*2,dh2,S.open?260:0,'dz-frd')+box(c.x+G,G*2+dh2,z+dr*0.6,c.w-G*2,dh2,S.open?260:0,'dz-frd');
       }else if(TYPES[f.t]&&TYPES[f.t].doors==='3'){
         // 3도어: 위 문 + 아래 서랍 2칸
         var dh=lo/2-G/2;
@@ -297,9 +303,10 @@ function pickHtml(name,map,cur,iconKey){
 }
 // 자주 쓰는 냉장고 구성 빠른 선택 (2026-12-07 사장님 요청)
 var PRESETS=[{n:'1도어 3대',t:['k1','k1','k1']},{n:'4도어 + 1도어',t:['k4','k1']},{n:'4도어 + 3도어',t:['k4','k3']},{n:'4도어 + 4도어',t:['k4','k4']}];
-function presetIcon(ts){var x=1,s='';ts.forEach(function(t){var w=TYPES[t].doors==='4'?22:15,d=TYPES[t].doors;
+function presetIcon(ts){var x=1,s='';ts.forEach(function(t){var w=(TYPES[t].doors==='4'||TYPES[t].doors==='k4')?22:15,d=TYPES[t].doors;
   s+='<rect x="'+x+'" y="1" width="'+w+'" height="30" rx="2" class="pi-b"/>';
   if(d==='4')s+='<line x1="'+(x+w/2)+'" y1="1" x2="'+(x+w/2)+'" y2="31"/><line x1="'+x+'" y1="17" x2="'+(x+w)+'" y2="17"/>';
+  else if(d==='k4')s+='<line x1="'+(x+w/2)+'" y1="1" x2="'+(x+w/2)+'" y2="16"/><line x1="'+x+'" y1="16" x2="'+(x+w)+'" y2="16"/><line x1="'+x+'" y1="23.5" x2="'+(x+w)+'" y2="23.5"/>';
   else if(d==='3')s+='<line x1="'+x+'" y1="17" x2="'+(x+w)+'" y2="17"/><line x1="'+x+'" y1="24" x2="'+(x+w)+'" y2="24"/>';
   else s+='<line x1="'+(x+w-4)+'" y1="12" x2="'+(x+w-4)+'" y2="20"/>';
   x+=w+3});return '<svg viewBox="0 0 '+(x)+' 32" aria-hidden="true">'+s+'</svg>'}
