@@ -296,6 +296,8 @@ DZ_BODY = '''<section class="dz-sec">
             </fieldset>
             <fieldset><legend>넣을 냉장고</legend>
               <label class="dz-unk"><input type="checkbox" id="dz-unk"> 모델명 모름 <small>(종류만 골라도 돼요)</small></label>
+              <p class="dz-sub">자주 쓰는 구성</p>
+              <div class="dz-presets" id="dz-presets"></div>
               <div id="dz-frs"></div>
               <button type="button" class="btn btn-soft dz-add" id="dz-add">+ 냉장고 추가</button>
               <p class="dz-hint">모델명은 냉장고 옆면이나 안쪽 스티커에 있어요. 찍어 둔 사진은 마지막에 문자 보낼 때 같이 첨부해 주세요.</p>

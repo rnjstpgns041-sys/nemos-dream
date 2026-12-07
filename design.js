@@ -7,6 +7,7 @@ var PHONE='01048353353';
 // 예시 치수 (mm). 정확한 치수는 모델 설치 가이드로 다시 확인한다.
 var TYPES={
   k1:{n:'키친핏 1도어 (냉장·냉동·김치)',w:595,h:1855,d:690,doors:'1'},
+  k3:{n:'키친핏 3도어 (위 문 + 아래 서랍 2칸)',w:595,h:1855,d:690,doors:'3'},
   k4:{n:'키친핏 4도어',w:912,h:1855,d:690,doors:'4'},
   big:{n:'양문형·일반 4도어 (뚱냉)',w:912,h:1800,d:920,doors:'4'},
   custom:{n:'직접 입력',w:600,h:1850,d:700,doors:'1'}
@@ -151,6 +152,11 @@ function render(){
       if(TYPES[f.t]&&TYPES[f.t].doors==='4'){
         s+=door(c.x+G,LOW+G/2,z,hw,top,'l','dz-frd')+door(c.x+c.w/2+G/2,LOW+G/2,z,hw,top,'r','dz-frd');
         s+=box(c.x+G,G,z+dr,hw,lo,S.open?260:0,'dz-frd')+box(c.x+c.w/2+G/2,G,z+dr,hw,lo,S.open?260:0,'dz-frd');
+      }else if(TYPES[f.t]&&TYPES[f.t].doors==='3'){
+        // 3도어: 위 문 + 아래 서랍 2칸
+        var dh=lo/2-G/2;
+        s+=door(c.x+G,LOW+G/2,z,c.w-G*2,top,'r','dz-frd');
+        s+=box(c.x+G,G,z+dr,c.w-G*2,dh,S.open?260:0,'dz-frd')+box(c.x+G,G*2+dh,z+dr*0.6,c.w-G*2,dh,S.open?260:0,'dz-frd');
       }else{
         // 1도어: 위아래 통문 한 짝 (2026-12-07 사장님 요청: 3도어처럼 보이지 않게)
         s+=door(c.x+G,G,z,c.w-G*2,L.bodyH-G*2,'r','dz-frd');
@@ -289,7 +295,18 @@ function icon(k){
 function pickHtml(name,map,cur,iconKey){
   return Object.keys(map).map(function(k){return '<label><input type="radio" name="'+name+'" value="'+k+'"'+(k===cur?' checked':'')+'>'+icon(iconKey?iconKey(k):k)+'<span>'+map[k].n+'</span></label>'}).join('');
 }
+// 자주 쓰는 냉장고 구성 빠른 선택 (2026-12-07 사장님 요청)
+var PRESETS=[{n:'1도어 3대',t:['k1','k1','k1']},{n:'4도어 + 1도어',t:['k4','k1']},{n:'4도어 + 3도어',t:['k4','k3']},{n:'4도어 + 4도어',t:['k4','k4']}];
+function presetIcon(ts){var x=1,s='';ts.forEach(function(t){var w=TYPES[t].doors==='4'?22:15,d=TYPES[t].doors;
+  s+='<rect x="'+x+'" y="1" width="'+w+'" height="30" rx="2" class="pi-b"/>';
+  if(d==='4')s+='<line x1="'+(x+w/2)+'" y1="1" x2="'+(x+w/2)+'" y2="31"/><line x1="'+x+'" y1="17" x2="'+(x+w)+'" y2="17"/>';
+  else if(d==='3')s+='<line x1="'+x+'" y1="17" x2="'+(x+w)+'" y2="17"/><line x1="'+x+'" y1="24" x2="'+(x+w)+'" y2="24"/>';
+  else s+='<line x1="'+(x+w-4)+'" y1="12" x2="'+(x+w-4)+'" y2="20"/>';
+  x+=w+3});return '<svg viewBox="0 0 '+(x)+' 32" aria-hidden="true">'+s+'</svg>'}
+function drawPresets(){var cur=S.fr.map(function(f){return f.t}).join(',');
+  $('dz-presets').innerHTML=PRESETS.map(function(p,i){return '<button type="button" data-p="'+i+'" aria-pressed="'+(p.t.join(',')===cur)+'">'+presetIcon(p.t)+'<span>'+p.n+'</span></button>'}).join('')}
 function drawForm(){
+  drawPresets();
   $('dz-frs').innerHTML=S.fr.map(frRow).join('');
   $('dz-add').hidden=S.fr.length>=4;
   $('dz-unk').checked=S.unk;
@@ -344,6 +361,8 @@ function bind(){
     update();
   });
   $('dz-frs').addEventListener('click',function(ev){var b=ev.target.closest('.dz-del');if(!b)return;S.fr.splice(+b.dataset.i,1);drawForm();update()});
+  $('dz-presets').addEventListener('click',function(ev){var b=ev.target.closest('button[data-p]');if(!b)return;
+    S.fr=PRESETS[+b.dataset.p].t.map(function(t){var T=TYPES[t];return {t:t,w:T.w,h:T.h,d:T.d,m:''}});drawForm();update()});
   $('dz-add').addEventListener('click',function(){S.fr.push({t:'k1',w:595,h:1855,d:690,m:''});drawForm();update()});
   $('dz-unk').addEventListener('change',function(){S.unk=this.checked;drawForm()});
   document.querySelectorAll('input[name=dz-job]').forEach(function(r){r.addEventListener('change',function(){S.job=r.value;drawForm();update()})});

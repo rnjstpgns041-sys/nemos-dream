@@ -675,3 +675,11 @@ footer .links{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
 .ptable td b{color:#028a3f;white-space:nowrap}
 .pt-h{margin:22px 0 8px;font-size:18px}
 .pt-list{margin:0;padding-left:20px;line-height:1.8}
+.dz-sub{margin:6px 0 8px;font-size:14px;font-weight:700;color:#444}
+.dz-presets{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:14px}
+.dz-presets button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px;border:1.5px solid #e3e6e8;border-radius:12px;background:#fff;font:inherit;font-size:14px;font-weight:700;color:#222;cursor:pointer}
+.dz-presets button[aria-pressed=true]{border-color:#03c75a;background:#effaf3;color:#00843d}
+.dz-presets svg{height:40px;width:auto}
+.dz-presets svg rect.pi-b{fill:#f8f9fa;stroke:#3a3a3a;stroke-width:1.2}
+.dz-presets svg line{stroke:#3a3a3a;stroke-width:1}
+@media(min-width:560px){.dz-presets{grid-template-columns:repeat(4,1fr)}}
