@@ -152,10 +152,8 @@ function render(){
         s+=door(c.x+G,LOW+G/2,z,hw,top,'l','dz-frd')+door(c.x+c.w/2+G/2,LOW+G/2,z,hw,top,'r','dz-frd');
         s+=box(c.x+G,G,z+dr,hw,lo,S.open?260:0,'dz-frd')+box(c.x+c.w/2+G/2,G,z+dr,hw,lo,S.open?260:0,'dz-frd');
       }else{
-        // 1도어: 위 문 + 아래 서랍 2칸
-        var dh=lo/2-G/2;
-        s+=door(c.x+G,LOW+G/2,z,c.w-G*2,top,'r','dz-frd');
-        s+=box(c.x+G,G,z+dr,c.w-G*2,dh,S.open?260:0,'dz-frd')+box(c.x+G,G*2+dh,z+dr*0.6,c.w-G*2,dh,S.open?260:0,'dz-frd');
+        // 1도어: 위아래 통문 한 짝 (2026-12-07 사장님 요청: 3도어처럼 보이지 않게)
+        s+=door(c.x+G,G,z,c.w-G*2,L.bodyH-G*2,'r','dz-frd');
       }
       items.push({z:z,x:c.x,s:s});
       return;
