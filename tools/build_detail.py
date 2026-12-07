@@ -332,6 +332,29 @@ GUIDES = [
   [('1+1+1 · 4도어', '냉장고 구성에 맞춰 칸을 다시 나눠요. 김치냉장고까지 네 대를 나란히 넣은 현장도 있어요.'), ('기둥 제거', '가운데 기둥을 빼고 상부장과 천장을 보강해요.'), ('옵션 장 살리기', '옵션 냉장고장 틀은 그대로 두고 필요한 부분만 바꿔요.'), ('당일 사용', '대부분 하루 안에 끝나고 그날 냉장고를 넣어요.')],
   None, lambda w: '오브제' in fr(w) or '오브제' in w['t'], []),
 ]
+# 네이버 AI 브리핑이 잘 인용하는 형태(비용표·결정 요인·견적 체크리스트)를 비용 대표 페이지에 넣는다 (2026-12-07)
+_PT_ROWS = [('칸막이·기둥 제거 리폼', '30만원', '대부분 3~4시간'), ('칸막이 제거 + 남는 폭 틈새장', '70만원', '대부분 하루'),
+            ('새로 짜기 기본형·로봇청소기장', '110만원', '현장 설치 대부분 하루'), ('새로 짜기 + 렌지장·밥솥장·오븐장', '120만원', '현장 설치 대부분 하루'),
+            ('새로 짜기 + 밥솥장·렌지장', '125만원', '현장 설치 대부분 하루'), ('새로 짜기 + 홈바장', '140만원', '현장 설치 대부분 하루'),
+            ('새로 짜기 + 홈바장·렌지장(또는 밥솥장)', '150만원', '현장 설치 대부분 하루')]
+_PT_FACTORS = ['칸막이·기둥만 빼는지, 장을 새로 짜는지 (리폼 30만원, 새로 짜기 110만원부터)',
+               '렌지장·밥솥장·오븐장·홈바장을 같이 넣는지 (110~150만원)',
+               '남는 폭에 틈새장을 짜는지 (칸막이 제거와 함께 70만원)',
+               '현장 상태와 크기 (사진을 보고 최종 금액 안내)']
+_PT_CHECK = ['철거·상부장과 천장 보강·바닥 벽 마감·폐자재 처리가 기본가에 들어 있는지 (네모의꿈 리폼은 모두 포함)',
+             '자재 등급 (네모의꿈은 포름알데히드 0.5mg/L 이하 E0 자재)',
+             '처짐·기울어짐 AS 기간 (네모의꿈은 평생 무상)',
+             '하청 없이 직접 시공하는지 (한샘·현대리바트 시공팀장 출신 대표 직접 시공)']
+PT_SLUGS = ('partition-cost', 'fridge-cabinet-price', 'fridge-cabinet-make-cost', 'fridge-cabinet-reform-cost')
+def _pt_section(name, slug):
+    rows = _PT_ROWS[:3] if slug in ('partition-cost', 'fridge-cabinet-reform-cost') else _PT_ROWS
+    return ('<section class="band"><div class="wrap"><div class="sec-head"><p class="kicker">한눈에 보기</p><h2>%s<br><em>작업별 비용표</em></h2></div>'
+            '<table class="ptable"><thead><tr><th>작업</th><th>비용(VAT 별도)</th><th>현장 작업 시간</th></tr></thead><tbody>%s</tbody></table>'
+            '<h3 class="pt-h">비용이 달라지는 것</h3><ul class="pt-list">%s</ul>'
+            '<h3 class="pt-h">견적 받을 때 확인할 것</h3><ul class="pt-list">%s</ul>'
+            '<p class="price-note">견적은 냉장고장 사진 2장, 지역, 냉장고 모델명을 010-4835-3353으로 문자 주시면 돼요. 2026년 12월 기준 네모의꿈 가격이에요.</p>'
+            '</div></section>') % (name, ''.join('<tr><td>%s</td><td><b>%s</b></td><td>%s</td></tr>' % r for r in rows),
+                                   ''.join('<li>%s</li>' % x for x in _PT_FACTORS), ''.join('<li>%s</li>' % x for x in _PT_CHECK))
 for slug, name, title, kicker, h1, intro, points, steps, sel, faq in GUIDES:
     mine = [w for w in works if sel(w)]
     pts = ''.join('<div class="factor"><span class="ic">%02d</span><h3>%s</h3><p>%s</p></div>' % (n, t, d) for n, (t, d) in enumerate(points, 1))
@@ -340,6 +363,7 @@ for slug, name, title, kicker, h1, intro, points, steps, sel, faq in GUIDES:
     fq = ('<section><div class="wrap"><div class="sec-head"><p class="kicker">자주 묻는 질문</p><h2>많이<br><em>물어보세요</em></h2></div><div class="faq">%s</div></div></section>'
           % ''.join('<details><summary>%s</summary><p class="a">%s</p></details>' % (q, a) for q, a in faq)) if faq else ''
     areas_ = ''.join('<a href="area-%s.html">%s %s</a>' % (s, n, name) for s, n, *_ in AREAS)
+    ptab = _pt_section(name, slug) if slug in PT_SLUGS else ''
     body = '''<section>
   <div class="wrap">
     <div class="area-intro"><p>%s</p></div>
@@ -347,7 +371,7 @@ for slug, name, title, kicker, h1, intro, points, steps, sel, faq in GUIDES:
     <p class="price-note">%s <a href="price.html">비용 자세히 보기</a></p>
   </div>
 </section>
-%s
+%s%s
 <section class="%s">
   <div class="wrap">
     <div class="sec-head"><p class="kicker">실제 현장 %d곳</p><h2>%s<br><em>작업 사례</em></h2></div>
@@ -360,7 +384,7 @@ for slug, name, title, kicker, h1, intro, points, steps, sel, faq in GUIDES:
     <div class="area-others"><span>지역별로 보기</span>%s</div>
   </div>
 </section>
-''' % (intro, pts, '냉장고장 맞춤제작 110만원부터, 칸막이 제거 부분 리폼 30만원(VAT 별도).', st, '' if steps else 'band', len(mine), name, ''.join(card(w) for w in mine), fq, areas_)
+''' % (intro, pts, '냉장고장 맞춤제작 110만원부터, 칸막이 제거 부분 리폼 30만원(VAT 별도).', ptab, st, '' if steps else 'band', len(mine), name, ''.join(card(w) for w in mine), fq, areas_)
     ldj = crumbs([('홈', ''), (name, slug)])
     if faq:
         ldj += ld({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]})

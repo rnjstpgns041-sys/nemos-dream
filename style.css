@@ -669,3 +669,9 @@ footer .links{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
 .dz-door.top,.dz-cab.top{fill:#ddd0b9;stroke:#bba98c;stroke-width:2}.dz-door.side,.dz-cab.side{fill:#d2c3a8;stroke:#bba98c;stroke-width:2}
 .dz-door.open{fill:#ede3d1}
 .dz-frd,.dz-frd.front{fill:#f9fafb;stroke:#cdd2d8;stroke-width:2}
+.ptable{width:100%;border-collapse:collapse;margin:8px 0 20px;font-size:15px;background:#fff;border-radius:12px;overflow:hidden}
+.ptable th,.ptable td{padding:12px 10px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}
+.ptable th{background:#f3f7f4;font-weight:700;font-size:14px}
+.ptable td b{color:#028a3f;white-space:nowrap}
+.pt-h{margin:22px 0 8px;font-size:18px}
+.pt-list{margin:0;padding-left:20px;line-height:1.8}
