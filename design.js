@@ -216,8 +216,8 @@ function render(){
   // 칸 사이(판재 20, 냉장고 사이 10) 눈금
   var seps=[[0,SIDE]];
   L.cols.forEach(function(c,i){var nx=i<L.cols.length-1?L.cols[i+1].x:L.W;seps.push([c.x+c.w,nx-(c.x+c.w)])});
-  seps.forEach(function(sp){var m=P(sp[0]+sp[1]/2,0,0);
-    dim+='<line class="dz-tick" x1="'+m[0]+'" y1="'+(yy-30)+'" x2="'+m[0]+'" y2="'+(yy+90)+'"/><text class="dz-sp" x="'+m[0]+'" y="'+(yy+150)+'">'+Math.round(sp[1])+'</text>'});
+  seps.forEach(function(sp,i){var m=P(sp[0]+sp[1]/2,0,0),end=i===0||i===seps.length-1; // 양 끝 옆판 20은 숫자 표시 안 함 (2026-12-07 사장님 요청)
+    dim+='<line class="dz-tick" x1="'+m[0]+'" y1="'+(yy-30)+'" x2="'+m[0]+'" y2="'+(yy+90)+'"/>'+(end?'':'<text class="dz-sp" x="'+m[0]+'" y="'+(yy+150)+'">'+Math.round(sp[1])+'</text>')});
   L.cols.forEach(function(c){
     var a=P(c.x,0,0),b=P(c.x+c.w,0,0);
     dim+='<text class="dz-dt" x="'+((+a[0]+ +b[0])/2)+'" y="'+(yy+72)+'">'+Math.round(c.w)+'</text>';
