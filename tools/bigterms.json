@@ -6034,5 +6034,477 @@
    "blog_ours": false,
    "sites": []
   }
+ ],
+ "2026-12-08": [
+  {
+   "q": "냉장고장 제작",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "냉장고장",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "냉장고장 수납장",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "냉장고장 리폼",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "냉장고장 홈바",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "냉장고장 가격",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "fridgecut.homecareland.co.kr/contact/",
+    "ulmadna.com/",
+    "fridgeremove.homecareland.co.kr/contact/",
+    "thewanthouse.co.kr/refrigeratormakeoverprice43/"
+   ]
+  },
+  {
+   "q": "냉장고장 칸막이 제거",
+   "web": false,
+   "nemos": false,
+   "blog_ours": true,
+   "sites": []
+  },
+  {
+   "q": "냉장고장 칸막이 제거 비용",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "nemojari.com/jobs/fridge-partition-removal-cost/",
+    "aboderepair.co.kr/",
+    "jangfit.korhomecare.com/naengjanggojang-kanmagi-cheolgeo/",
+    "dorurak.com/",
+    "nemos-dream.com/guide-partition"
+   ]
+  },
+  {
+   "q": "냉장고장 칸막이 철거",
+   "web": true,
+   "nemos": false,
+   "blog_ours": true,
+   "sites": [
+    "nemojari.com/jobs/move-in-fridge-cabinet/",
+    "jangfit.korhomecare.com/naengjanggojang-kanmagi-cheolgeo/",
+    "dorurak.com/",
+    "gomkitchen.co.kr/"
+   ]
+  },
+  {
+   "q": "키친핏 냉장고장",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "삼성 키친핏 냉장고장",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "키친핏 냉장고장 제작",
+   "web": false,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "키친핏 냉장고장 사이즈",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "nemos-dream.com/guide-kitchenfit",
+    "ittemlab.com/kitchen-fit-fridge-samsung-vs-lg-fit-max/"
+   ]
+  },
+  {
+   "q": "키친핏 냉장고장 깊이",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "www.samsung.com/sec/",
+    "nemos-dream.com/guide-kitchenfit",
+    "ittemlab.com/kitchen-fit-fridge-samsung-vs-lg-fit-max/"
+   ]
+  },
+  {
+   "q": "키친핏 냉장고장 리폼",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "냉장고장 리폼 비용",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "thewanthouse.co.kr/remodel-cost/",
+    "gomkitchen.co.kr/"
+   ]
+  },
+  {
+   "q": "천안 냉장고장 리폼",
+   "web": false,
+   "nemos": false,
+   "blog_ours": true,
+   "sites": []
+  },
+  {
+   "q": "냉장고장 제작 비용",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "custombuilt.korjipsuri.com/services/",
+    "fridgereform.korhomecare.com/fridge-cabinet-custom-build/"
+   ]
+  },
+  {
+   "q": "뚱냉 냉장고장 제작",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "냉장고장 제작 가격",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "thewanthouse.co.kr/refrigeratormakeoverprice43/",
+    "jicgong.com/",
+    "ulmadna.com/"
+   ]
+  },
+  {
+   "q": "냉장고장 제작 금액",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "ulmadna.com/",
+    "simplewoody.com/ko/living/built-in-refrigerator-installation-cost-calculator.html",
+    "gomkitchen.co.kr/",
+    "nemojari.com/jobs/fridge-cabinet-custom-cost/"
+   ]
+  },
+  {
+   "q": "비스포크 냉장고장",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "비스포크 냉장고장 제작",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "비스포크 냉장고장 450",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "www.coupang.com/",
+    "www.lotteon.com/p/display/main/lotteon",
+    "www.ssg.com/",
+    "m.ssg.com/item/itemView.ssg?itemId=1000446612028",
+    "m.danawa.com/product/productList.html?cateCode=15236224",
+    "itempage3.auction.co.kr/DetailView.aspx?itemno=F579317674"
+   ]
+  },
+  {
+   "q": "비스포크 냉장고장 사이즈",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "nemos-dream.com/guide-kitchenfit",
+    "www.feeldesign.ai/ko/post/bespoke-kitchen-fit-refrigerator-cabinet-guide-2026"
+   ]
+  },
+  {
+   "q": "비스포크 냉장고장 깊이",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "nemos-dream.com/fridge-bespoke",
+    "nemojari.com/jobs/samsung-fridge-cabinet/",
+    "m.view.nate.com/",
+    "www.feeldesign.ai/ko/post/bespoke-kitchen-fit-refrigerator-cabinet-guide-2026"
+   ]
+  },
+  {
+   "q": "비스포크 냉장고장 수납장",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "www.11st.co.kr/",
+    "www.zenwood.co.kr/"
+   ]
+  },
+  {
+   "q": "김치냉장고장 수납장",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "김치냉장고장",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "김치냉장고장 홈바",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "www.coupang.com/"
+   ]
+  },
+  {
+   "q": "김치냉장고장 활용",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "meatsister.pickfolder.co.kr/"
+   ]
+  },
+  {
+   "q": "김치냉장고장 팬트리",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "김치냉장고장 선반",
+   "web": true,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": [
+    "www.11st.co.kr/",
+    "www.lotteon.com/p/display/main/lotteon"
+   ]
+  },
+  {
+   "q": "대전 냉장고장",
+   "web": false,
+   "nemos": true,
+   "blog_ours": true,
+   "sites": []
+  },
+  {
+   "q": "대전 냉장고장 리폼",
+   "web": false,
+   "nemos": true,
+   "blog_ours": true,
+   "sites": []
+  },
+  {
+   "q": "대전 냉장고장 제작",
+   "web": false,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "대전 냉장고장 리폼 가격",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "nemos-dream.com/kw-yuseong-pricing",
+    "jicgong.com/",
+    "interior.korhomefactory.com/",
+    "resunab.korhomefactory.com/daejeon"
+   ]
+  },
+  {
+   "q": "대전 냉장고장 리폼 업체",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "세종 냉장고장 리폼",
+   "web": false,
+   "nemos": false,
+   "blog_ours": true,
+   "sites": []
+  },
+  {
+   "q": "세종 냉장고장 깊이",
+   "web": true,
+   "nemos": true,
+   "blog_ours": true,
+   "sites": [
+    "nemos-dream.com/kw-sejong-ttungnaeng",
+    "intref.korhomefactory.com/",
+    "nemojari.com/fridge-cabinet/naseong/"
+   ]
+  },
+  {
+   "q": "세종 냉장고장 리폼 가격",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "nemos-dream.com/kw-sejong-pricing",
+    "soomgo.com/"
+   ]
+  },
+  {
+   "q": "천안 냉장고장",
+   "web": false,
+   "nemos": false,
+   "blog_ours": true,
+   "sites": []
+  },
+  {
+   "q": "천안 냉장고장 철거",
+   "web": true,
+   "nemos": false,
+   "blog_ours": true,
+   "sites": [
+    "maderef.korhomefactory.com/%EC%B2%9C%EC%95%88%EB%83%89%EC%9E%A5%EA%B3%A0%EC%9E%A5%EC%A0%9C",
+    "dorurak.com/"
+   ]
+  },
+  {
+   "q": "천안 냉장고장 제작",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  },
+  {
+   "q": "천안 냉장고장 가격",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "nemos-dream.com/kw-cheonan-pricing",
+    "blog.hansungshowcase.kr/cheonansyokeiseunaetjatgo-seolchi-jeon-pildok-2026nyeon-gagyeok-bi",
+    "miso.kr/blog/thread/%EC%B2%9C%EC%95%88/%EB%83%89%EC%9E%A5%EA%B3%A0-%EC%84%A4%EC%B9%98-%EC%",
+    "interior.korhomefactory.com/"
+   ]
+  },
+  {
+   "q": "천안 냉장고장 제작 비용",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "nemos-dream.com/area-cheonan",
+    "interior.korhomefactory.com/",
+    "ref.korhomefactory.com/",
+    "refrigerator.kzipsuri.com/cheonan-fridge-cabinet"
+   ]
+  },
+  {
+   "q": "청주 냉장고장",
+   "web": false,
+   "nemos": true,
+   "blog_ours": true,
+   "sites": []
+  },
+  {
+   "q": "청주 냉장고장 리폼",
+   "web": false,
+   "nemos": false,
+   "blog_ours": true,
+   "sites": []
+  },
+  {
+   "q": "청주 냉장고장 제작",
+   "web": true,
+   "nemos": true,
+   "blog_ours": true,
+   "sites": [
+    "nemos-dream.com/area-cheongju"
+   ]
+  },
+  {
+   "q": "청주 냉장고장 철거",
+   "web": true,
+   "nemos": false,
+   "blog_ours": true,
+   "sites": [
+    "jicgong.com/"
+   ]
+  },
+  {
+   "q": "청주 냉장고장 리폼 가격",
+   "web": true,
+   "nemos": true,
+   "blog_ours": false,
+   "sites": [
+    "nemos-dream.com/kw-cheongju-pricing",
+    "jicgong.com/",
+    "soomgo.com/"
+   ]
+  },
+  {
+   "q": "청주 냉장고장 홈바",
+   "web": true,
+   "nemos": true,
+   "blog_ours": true,
+   "sites": [
+    "nemos-dream.com/kw-cheongju-fridgebar",
+    "fridgecabinet.kzipsuri.com/"
+   ]
+  },
+  {
+   "q": "아산 냉장고장",
+   "web": false,
+   "nemos": false,
+   "blog_ours": false,
+   "sites": []
+  }
  ]
 }
