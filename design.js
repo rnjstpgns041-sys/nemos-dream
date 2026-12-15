@@ -227,7 +227,7 @@ function render(){
   // 칸 사이(판재 20, 냉장고 사이 10) 눈금
   var seps=[[0,SIDE]];
   L.cols.forEach(function(c,i){var nx=i<L.cols.length-1?L.cols[i+1].x:L.W;seps.push([c.x+c.w,nx-(c.x+c.w)])});
-  seps.forEach(function(sp,i){var m=P(sp[0]+sp[1]/2,0,0),end=i===0||i===seps.length-1; // 양 끝 옆판 20은 숫자 표시 안 함 (2026-12-07 사장님 요청)
+  seps.forEach(function(sp,i){var m=P(sp[0]+sp[1]/2,0,0),end=false; // 양 끝 옆판 20도 다시 표시 (2026-12-16 사장님 요청)
     dim+='<line class="dz-tick" x1="'+m[0]+'" y1="'+(yy-30)+'" x2="'+m[0]+'" y2="'+(yy+90)+'"/>'+(end?'':'<text class="dz-sp" x="'+m[0]+'" y="'+(yy+150)+'">'+Math.round(sp[1])+'</text>')});
   L.cols.forEach(function(c){
     var a=P(c.x,0,0),b=P(c.x+c.w,0,0);
@@ -303,7 +303,7 @@ function pickHtml(name,map,cur,iconKey){
   return Object.keys(map).map(function(k){return '<label><input type="radio" name="'+name+'" value="'+k+'"'+(k===cur?' checked':'')+'>'+icon(iconKey?iconKey(k):k)+'<span>'+map[k].n+'</span></label>'}).join('');
 }
 // 자주 쓰는 냉장고 구성 빠른 선택 (2026-12-07 사장님 요청)
-var PRESETS=[{n:'1도어 3대',t:['k1','k1','k1']},{n:'4도어 + 1도어',t:['k4','k1']},{n:'4도어 + 3도어',t:['k4','k3']},{n:'4도어 + 4도어',t:['k4','k4']},{n:'4도어 + 김치 4도어',t:['k4','kim4']},{n:'1도어 + 김치 4도어',t:['k1','kim4']}];
+var PRESETS=[{n:'1도어 3대',t:['k1','k1','k1']},{n:'4도어 + 1도어',t:['k4','k1']},{n:'4도어 + 3도어',t:['k4','k3']},{n:'4도어 + 김치 4도어',t:['k4','kim4']}];
 function presetIcon(ts){var x=1,s='';ts.forEach(function(t){var w=(TYPES[t].doors==='4'||TYPES[t].doors==='k4')?22:15,d=TYPES[t].doors;
   s+='<rect x="'+x+'" y="1" width="'+w+'" height="30" rx="2" class="pi-b"/>';
   if(d==='4')s+='<line x1="'+(x+w/2)+'" y1="1" x2="'+(x+w/2)+'" y2="31"/><line x1="'+x+'" y1="17" x2="'+(x+w)+'" y2="17"/>';
