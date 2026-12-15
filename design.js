@@ -9,7 +9,7 @@ var TYPES={
   k1:{n:'키친핏 1도어 (냉장·냉동·김치)',w:595,h:1855,d:690,doors:'1'},
   k3:{n:'키친핏 3도어 (위 문 + 아래 서랍 2칸)',w:595,h:1855,d:690,doors:'3'},
   k4:{n:'키친핏 4도어',w:912,h:1855,d:690,doors:'4'},
-  kim4:{n:'4도어 김치냉장고 (위 양문 + 아래 서랍 2칸)',w:912,h:1855,d:690,doors:'k4'},
+  kim4:{n:'4도어 김치냉장고 (위 양문 + 아래 서랍 2칸)',w:799,h:1855,d:690,doors:'k4'},
   big:{n:'양문형·일반 4도어 (뚱냉)',w:912,h:1800,d:920,doors:'4'},
   custom:{n:'직접 입력',w:600,h:1850,d:700,doors:'1'}
 };
@@ -155,8 +155,9 @@ function render(){
         s+=box(c.x+G,G,z+dr,hw,lo,S.open?260:0,'dz-frd')+box(c.x+c.w/2+G/2,G,z+dr,hw,lo,S.open?260:0,'dz-frd');
       }else if(TYPES[f.t]&&TYPES[f.t].doors==='k4'){
         // 4도어 김치냉장고: 위 절반 좌우 양문 + 아래 가로 서랍 2칸 (2026-12-07 사장님 사진 참고)
-        var fh=L.bodyH-G*2,uh=fh*0.5,dh2=(fh-uh-G*2)/2;
-        s+=door(c.x+G,G*3+dh2*2,z,hw,uh,'l','dz-frd')+door(c.x+c.w/2+G/2,G*3+dh2*2,z,hw,uh,'r','dz-frd');
+        // 가로줄을 옆 냉장고·키큰장 가운데 줄(LOW)에 맞춘다 (2026-12-15 사장님 요청)
+        var dh2=lo/2-G/2;
+        s+=door(c.x+G,LOW+G/2,z,hw,top,'l','dz-frd')+door(c.x+c.w/2+G/2,LOW+G/2,z,hw,top,'r','dz-frd');
         s+=box(c.x+G,G,z+dr,c.w-G*2,dh2,S.open?260:0,'dz-frd')+box(c.x+G,G*2+dh2,z+dr*0.6,c.w-G*2,dh2,S.open?260:0,'dz-frd');
       }else if(TYPES[f.t]&&TYPES[f.t].doors==='3'){
         // 3도어: 위 문 + 아래 서랍 2칸
