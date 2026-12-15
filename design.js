@@ -302,7 +302,7 @@ function pickHtml(name,map,cur,iconKey){
   return Object.keys(map).map(function(k){return '<label><input type="radio" name="'+name+'" value="'+k+'"'+(k===cur?' checked':'')+'>'+icon(iconKey?iconKey(k):k)+'<span>'+map[k].n+'</span></label>'}).join('');
 }
 // 자주 쓰는 냉장고 구성 빠른 선택 (2026-12-07 사장님 요청)
-var PRESETS=[{n:'1도어 3대',t:['k1','k1','k1']},{n:'4도어 + 1도어',t:['k4','k1']},{n:'4도어 + 3도어',t:['k4','k3']},{n:'4도어 + 4도어',t:['k4','k4']}];
+var PRESETS=[{n:'1도어 3대',t:['k1','k1','k1']},{n:'4도어 + 1도어',t:['k4','k1']},{n:'4도어 + 3도어',t:['k4','k3']},{n:'4도어 + 4도어',t:['k4','k4']},{n:'4도어 + 김치 4도어',t:['k4','kim4']},{n:'1도어 + 김치 4도어',t:['k1','kim4']}];
 function presetIcon(ts){var x=1,s='';ts.forEach(function(t){var w=(TYPES[t].doors==='4'||TYPES[t].doors==='k4')?22:15,d=TYPES[t].doors;
   s+='<rect x="'+x+'" y="1" width="'+w+'" height="30" rx="2" class="pi-b"/>';
   if(d==='4')s+='<line x1="'+(x+w/2)+'" y1="1" x2="'+(x+w/2)+'" y2="31"/><line x1="'+x+'" y1="17" x2="'+(x+w)+'" y2="17"/>';
