@@ -418,5 +418,8 @@ for _f in _gl.glob('*.html'):
     _t = open(_f).read()
     _n = re.sub(r'href="style\.css(\?v=[0-9a-f]+)?"', 'href="style.css?v=%s"' % _ver['style.css'], _t)
     _n = re.sub(r'src="design\.js(\?v=[0-9a-f]+)?"', 'src="design.js?v=%s"' % _ver['design.js'], _n)
+    # 집수리비버(soorigome) 블로그로 가는 링크는 모두 뺀다 (2026-12-16 사장님 요청)
+    _n = re.sub(r'<a [^>]*href="https?://(?:m\.)?blog\.naver\.com/soorigome[^"]*"[^>]*>.*?</a>', '', _n, flags=re.S)
+    _n = _n.replace("S='https://blog.naver.com/soorigome/'", "S='/case/'")
     if _n != _t: open(_f, 'w').write(_n)
 print('built')
