@@ -227,7 +227,7 @@ function render(){
   // 칸 사이(판재 20, 냉장고 사이 10) 눈금
   var seps=[[0,SIDE]];
   L.cols.forEach(function(c,i){var nx=i<L.cols.length-1?L.cols[i+1].x:L.W;seps.push([c.x+c.w,nx-(c.x+c.w)])});
-  seps.forEach(function(sp,i){var m=P(sp[0]+sp[1]/2,0,0),end=false; // 양 끝 옆판 20도 다시 표시 (2026-12-16 사장님 요청)
+  seps.forEach(function(sp,i){var m=P(sp[0]+sp[1]/2,0,0),last=i===seps.length-1,nb=i===0?L.cols[0]:last?L.cols[L.cols.length-1]:null,end=!!nb&&nb.k!=='fr'; // 양 끝 20은 냉장고가 벽에 닿는 쪽만 표시, 키큰장 쪽은 뺀다 (2026-12-17 사장님 요청)
     dim+='<line class="dz-tick" x1="'+m[0]+'" y1="'+(yy-30)+'" x2="'+m[0]+'" y2="'+(yy+90)+'"/>'+(end?'':'<text class="dz-sp" x="'+m[0]+'" y="'+(yy+150)+'">'+Math.round(sp[1])+'</text>')});
   L.cols.forEach(function(c){
     var a=P(c.x,0,0),b=P(c.x+c.w,0,0);
