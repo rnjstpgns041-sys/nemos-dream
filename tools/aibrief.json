@@ -11926,5 +11926,583 @@
     "가전지기"
    ]
   }
+ ],
+ "2026-12-28": [
+  {
+   "q": "냉장고장",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "냉장고장 제작",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "냉장고장 수납장",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "냉장고장 리폼",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "냉장고장 홈바",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "냉장고장 인테리어",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "기리니",
+    "human design",
+    "빛과디자인",
+    "프리지드",
+    "체리오렌지",
+    "삶에힘을넣어드립니다",
+    "플레이로그",
+    "kzipsuri.com"
+   ]
+  },
+  {
+   "q": "냉장고장 칸막이 제거 비용",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "아워뮤트",
+    "프로인테리어",
+    "작은공",
+    "아보드리페어",
+    "다고침집수리",
+    "도르락 DORURAK"
+   ]
+  },
+  {
+   "q": "냉장고장 칸막이 제거",
+   "ai": true,
+   "ours": false,
+   "nemojari": true,
+   "sources": [
+    "집잘알김프로",
+    "채움 홈케어",
+    "하마홈닥터 본점",
+    "뚝딱이하우징",
+    "korhomecare.com",
+    "도르락 DORURAK",
+    "아보드리페어",
+    "네모자리"
+   ]
+  },
+  {
+   "q": "냉장고장 칸막이 철거",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "냉장고장 칸막이 철거비용",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "키친핏 냉장고장",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "키친핏 냉장고장 제작",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "삼성 키친핏 냉장고장",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "키친핏 냉장고장 깊이",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "그레이",
+    "하리니",
+    "두드림디자인"
+   ]
+  },
+  {
+   "q": "키친핏 냉장고장 가격",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "키친핏 냉장고장 리폼",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "냉장고장 리폼 비용",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "싱싱홈케어 본점",
+    "싱크대아저씨",
+    "곰키친 by 백곰홈닥터",
+    "얼마드나",
+    "kjibsuri.com",
+    "더원하우스"
+   ]
+  },
+  {
+   "q": "냉장고장 제작 비용",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "뚱냉 냉장고장 제작",
+   "ai": true,
+   "ours": true,
+   "nemojari": false,
+   "sources": [
+    "두드림디자인",
+    "청오씽크",
+    "KIMTeamLeader",
+    "바미 BALMY",
+    "뗑가",
+    "집수리리폼왕",
+    "맞춤제작가구 네모의꿈"
+   ]
+  },
+  {
+   "q": "냉장고장 제작 가격",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "냉장고장 제작비",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "삶에힘을넣어드립니다",
+    "투데이리페어",
+    "얼마드나",
+    "곰키친 by 백곰홈닥터"
+   ]
+  },
+  {
+   "q": "비스포크 냉장고장",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "비스포크 냉장고장 제작",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "리본즈 ReBorns 공식",
+    "에제르 메뉴얼",
+    "feeldesign.ai"
+   ]
+  },
+  {
+   "q": "비스포크 냉장고장 사이즈",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "평강프라자",
+    "엘림비투비",
+    "따뜻한연블리",
+    "feeldesign.ai"
+   ]
+  },
+  {
+   "q": "비스포크 냉장고장 높이",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "평강프라자",
+    "엘림비투비",
+    "가전지기",
+    "주말이",
+    "리폼해봄",
+    "네이버 블로그"
+   ]
+  },
+  {
+   "q": "비스포크 냉장고장 1200",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "비스포크 냉장고장 설치비용",
+   "ai": true,
+   "ours": true,
+   "nemojari": false,
+   "sources": [
+    "삶에힘을넣어드립니다",
+    "직공 1644 3609",
+    "맞춤제작가구 네모의꿈",
+    "주식회사 직공",
+    "feeldesign.ai"
+   ]
+  },
+  {
+   "q": "김치냉장고장",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "김치냉장고 장 제작",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "픽스앤홈",
+    "라이프업집수리",
+    "청화홈케어",
+    "집새로이",
+    "짜몽이파파",
+    "인생집수리",
+    "행집사",
+    "오늘의집"
+   ]
+  },
+  {
+   "q": "김치냉장고장 활용",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "김치냉장고장 선반",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "김치냉장고장 리폼",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "김치냉장고장 문달기",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "홈케어센스",
+    "Rescale",
+    "하마홈닥터 본점",
+    "정직한닥터리",
+    "임당백시공"
+   ]
+  },
+  {
+   "q": "대전 냉장고장",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "대전 냉장고장 제작",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "대전 냉장고장 리폼",
+   "ai": true,
+   "ours": false,
+   "nemojari": true,
+   "sources": [
+    "매직인",
+    "삶에힘을넣어드립니다",
+    "디자인어썸",
+    "주식회사 직공",
+    "태승가구",
+    "네모자리",
+    "kzipsuri.com",
+    "반셀끝"
+   ]
+  },
+  {
+   "q": "대전 냉장고장 시공",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "매직인",
+    "삶에힘을넣어드립니다",
+    "디자인어썸"
+   ]
+  },
+  {
+   "q": "대전 냉장고장 가격",
+   "ai": true,
+   "ours": true,
+   "nemojari": false,
+   "sources": [
+    "맞춤제작가구 네모의꿈",
+    "korhomefactory.com"
+   ]
+  },
+  {
+   "q": "대전 냉장고장 업체",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "세종 냉장고장 리폼",
+   "ai": true,
+   "ours": true,
+   "nemojari": false,
+   "sources": [
+    "행복",
+    "아집코리아",
+    "soh569",
+    "가구리폼전문시공",
+    "오브제퍼니쳐",
+    "집잘알김프로",
+    "맞춤제작가구 네모의꿈"
+   ]
+  },
+  {
+   "q": "세종 냉장고장 깊이",
+   "ai": true,
+   "ours": true,
+   "nemojari": false,
+   "sources": [
+    "두드림디자인",
+    "평강프라자",
+    "맞춤제작가구 네모의꿈",
+    "jibsuriworld.com"
+   ]
+  },
+  {
+   "q": "세종 냉장고장 리폼 가격",
+   "ai": true,
+   "ours": true,
+   "nemojari": false,
+   "sources": [
+    "QTspookie",
+    "맞춤제작가구 네모의꿈",
+    "더원하우스"
+   ]
+  },
+  {
+   "q": "천안 냉장고장 리폼",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "핏앤장",
+    "싱크대아저씨",
+    "오인테리오",
+    "카카오홈케어",
+    "연호산업",
+    "집수리비버본점"
+   ]
+  },
+  {
+   "q": "천안 냉장고장",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "천안 냉장고장 제작",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "천안 냉장고장 철거",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "천안 냉장고장 인테리어",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "천안 냉장고장 리폼 가격",
+   "ai": true,
+   "ours": true,
+   "nemojari": true,
+   "sources": [
+    "리본즈 ReBorns 공식",
+    "홈리폼마스터",
+    "원데이집수리",
+    "싱크대아저씨",
+    "맞춤제작가구 네모의꿈",
+    "네모자리"
+   ]
+  },
+  {
+   "q": "청주 냉장고장",
+   "ai": true,
+   "ours": true,
+   "nemojari": false,
+   "sources": [
+    "집잘알김프로",
+    "이대박가구",
+    "다시도전",
+    "댕블리",
+    "디자인어썸",
+    "네이버 블로그",
+    "맞춤제작가구 네모의꿈"
+   ]
+  },
+  {
+   "q": "청주 냉장고장 제작",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "청주 냉장고장 리폼",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "옥슈슈차",
+    "싱싱홈케어 본점",
+    "다시도전",
+    "KIMTeamLeader",
+    "이대박가구",
+    "고집코리아 직공",
+    "가구리폼전문시공",
+    "주식회사 직공"
+   ]
+  },
+  {
+   "q": "청주 냉장고장 시공",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "옥슈슈차",
+    "싱싱홈케어 본점",
+    "다시도전",
+    "KIMTeamLeader",
+    "이대박가구",
+    "고집코리아 직공",
+    "가구리폼전문시공",
+    "주식회사 직공"
+   ]
+  },
+  {
+   "q": "청주 냉장고장 리폼 가격",
+   "ai": true,
+   "ours": true,
+   "nemojari": false,
+   "sources": [
+    "김뉴니",
+    "오브제퍼니쳐",
+    "싱크대아저씨",
+    "디자인어썸",
+    "맞춤제작가구 네모의꿈",
+    "더원하우스",
+    "주식회사 직공"
+   ]
+  },
+  {
+   "q": "청주 냉장고장 홈바",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "아산 냉장고장",
+   "ai": false,
+   "ours": false,
+   "nemojari": false,
+   "sources": []
+  },
+  {
+   "q": "키친핏 냉장고장 높이",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "하리니",
+    "브라더 하우스",
+    "평강프라자",
+    "가전담",
+    "가전지기",
+    "리폼해봄"
+   ]
+  },
+  {
+   "q": "비스포크 냉장고장 깊이",
+   "ai": true,
+   "ours": false,
+   "nemojari": false,
+   "sources": [
+    "평강프라자",
+    "가전지기"
+   ]
+  }
  ]
 }
