@@ -242,3 +242,6 @@ footer ul{display:grid;grid-template-columns:repeat(2,auto);gap:0 36px}footer li
 .flat .still{display:block;width:100%;max-width:640px;border-radius:32px}.flat .pic .still{max-width:none;height:100%;object-fit:cover}
 .flat .pin2{position:relative;height:auto;min-height:100svh}.flat .slide{min-height:460px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rise{opacity:1;filter:none;transform:none}.js .read span{opacity:1}}
+/* 세게 넘겨도 구간을 건너뛰지 않고 다음 자리에서 멈춘다 */
+.story,.works,#s-steps{position:relative}.stop{position:absolute;left:0;width:1px;height:1px;pointer-events:none}
+@media(pointer:coarse){html{scroll-snap-type:y mandatory}main>section,.snp,.stop,.masonry article:nth-child(odd),.bas>:nth-child(odd),.rest li:nth-child(4n+1){scroll-snap-align:start;scroll-snap-stop:always}footer{scroll-snap-align:end}.story .stop,.works .stop{scroll-margin-top:calc(var(--hd)*-1)}}

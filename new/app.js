@@ -82,6 +82,9 @@ function loop(t){requestAnimationFrame(loop);const dt=Math.min(.05,(t-last)/1000
  const r=story.getBoundingClientRect();if(r.bottom>0){const to=progress(story),sz=S.size();if(!inS){ps=to;seen=true}inS=true;if(ps!==to||sz||seen){ps=chase(ps,to,SPEED.story,8,dt);seen=false;texts(ps);scene(ps);$('hint').style.opacity=1-seg(ps,.005,.03)}}else inS=false;
  const w=works.getBoundingClientRect();if(w.top<innerHeight&&w.bottom>0){const to=progress(works);if(!inW){pw=to;wscene(pw)}inW=true;if(pw!==to){pw=chase(pw,to,SPEED.works,9,dt);wscene(pw)}}else inW=false}
 if(!flat){texts(0);requestAnimationFrame(loop)}
+/* 손가락으로 넘길 때 멈추는 자리: 이야기 장면, 시공 사례, 진행 카드마다 하나씩 */
+const stop=(box,css)=>{const e=document.createElement('i');e.className='stop';e.style.cssText=css;box.append(e);return e};
+if(!flat){const at=(box,ps)=>ps.forEach(p=>stop(box,`top:calc((100% - 100svh)*${p})`));at(story,[0,.22,.42,.66,.81,1]);at(works,[0,...CASES.map((c,i)=>(i+.8)/CASES.length)])}
 
 /* ---------- 위치 눈금, 글자 채우기, 등장 ---------- */
 const TK=[['home','처음'],['works','시공 전후'],['price','가격'],['services','하는 일'],['why','네모의꿈'],['steps','진행 순서'],['reviews','후기'],['faq','질문'],['area','출장 지역'],['quote','견적']];
@@ -151,6 +154,7 @@ level.addEventListener('pointermove',e=>{const r=level.getBoundingClientRect();b
 const deck=[...$('deck').children];deck.forEach((c,i)=>{c.style.setProperty('--i',i);see.observe(c)});
 function stack(){if(calm||!deck[0].offsetHeight)return;const gap=parseFloat(getComputedStyle($('deck')).rowGap)||28;deck.forEach((c,i)=>{const n=deck[i+1];if(!n)return;const r=c.getBoundingClientRect(),t=cl(1-(n.getBoundingClientRect().top-r.top)/(c.offsetHeight+gap));c.style.setProperty('--s',1-t*.05)})}
 addEventListener('scroll',stack,{passive:true});stack();
+if(!calm){const st=deck.map(()=>stop($('s-steps'),'')),put=()=>{const h=deck[0].offsetHeight;if(!h)return;const d=$('deck'),g=parseFloat(getComputedStyle(d).rowGap)||28,y=d.getBoundingClientRect().top-$('s-steps').getBoundingClientRect().top;st.forEach((e,i)=>{e.style.top=y+i*(h+g)+'px';e.style.scrollMarginTop=`calc(${getComputedStyle(deck[i]).top} - var(--hd))`})};new ResizeObserver(put).observe($('s-steps'))}
 
 /* ---------- 질문 대화: 내용은 index.html의 details에서 읽는다 ---------- */
 const QA=all('details',$('src')).map(d=>[d.querySelector('summary').textContent,d.querySelector('p').textContent,d.dataset.g,'top'in d.dataset]),log=$('log');let typing,cq=0;
